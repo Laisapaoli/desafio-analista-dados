@@ -58,11 +58,19 @@ jupyter notebook estatistica/analise_estatistica.ipynb
 | Reports & Dashboards for Lightning Experience | Trilha *Explorar Reports & Dashboards do Lightning Experience* + emblemas *Relatórios e painéis* e *Criar relatórios e painéis* | ✅ |
 | Data Modeling e Data Management | Emblemas *Modelagem de dados* e *Gerenciamento de dados* + trilha *Gerenciar dados como administrador* | ✅ |
 
-Outros emblemas relevantes: Qualidade dos dados, Administração da lista de opções, Gerenciamento de usuários, Salesforce CRM.
+Outros emblemas relevantes: Qualidade dos dados, Administração da lista de opções, Gerenciamento de usuários, Salesforce CRM
 
+| ## Sobre o uso de IA
 
+Usei uma ferramenta de IA (Claude) como apoio durante o desafio: para tirar dúvidas, revisar partes do código em Python e SQL.
+O que fiz pessoalmente:
+- Executei todos os scripts e consultas na minha máquina e conferi os resultados
+- Montei todo o modelo no Salesforce: objetos, campos, fórmulas, regras de validação,
+  relatórios, painel e os dois Flows
+- Fiz a carga dos 1.930 registros pelo Data Loader e resolvi os erros que apareceram
+- Construí o dashboard no Power BI (medidas DAX, visuais e filtros)
+- Escolhi a recomendação final e preparei a defesa
 
-
-| 
+Consigo explicar e rodar qualquer parte do projeto.
 
 | 
